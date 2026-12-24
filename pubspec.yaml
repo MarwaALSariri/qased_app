@@ -1,0 +1,50 @@
+name: qased_app
+description: FictionX mobile app (qased_app) — shipment creation, tracking and delivery for the FictionX aggregator.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking / storage
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+
+  # Maps & location (pickup/destination picking, existing screens)
+  google_maps_flutter: ^2.6.0
+  geolocator: ^12.0.0
+
+
+  # Device integration
+  permission_handler: ^11.3.0
+  flutter_contacts: ^2.0.0
+  url_launcher: ^6.3.0
+
+  # New in this update: SOS / share-trip / promotions sharing / referrals
+  share_plus: ^10.0.0
+
+  # Invoice: show the carrier's invoice in the app and save / share it as PDF
+  printing: ^5.12.0
+  pdf: ^3.10.8
+
+  # UI: IBM Plex Sans Arabic, fetched and cached at runtime
+  google_fonts: ^6.2.1
+  geocoding: ^4.0.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/google_fonts/
